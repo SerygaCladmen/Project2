@@ -1,0 +1,10 @@
+Component,Type,Description
+User Interface,Input/Output,Пользовательский интерфейс для взаимодействия
+Authentication Service,Process,Аутентификация и авторизация пользователей
+Task Controller,Process,Контроллер для управления задачами
+Project Controller,Process,Контроллер для управления проектами
+Business Logic Layer,Process,Слой бизнес-логики приложения
+Data Access Layer,Process,Слой доступа к данным
+Database,Storage,База данных для хранения информации
+Notification System,Output,Система уведомлений
+Reporting Engine,Process,Генерация отчетов

@@ -1,0 +1,9 @@
+From_State,To_State,Event,Description
+None,New,createTask,Задача создана
+New,In Progress,startWork,Начало работы над задачей
+In Progress,Completed,completeTask,Задача выполнена
+In Progress,On Hold,pauseWork,Работа приостановлена
+On Hold,In Progress,resumeWork,Работа возобновлена
+New,Cancelled,cancelTask,Задача отменена
+In Progress,Cancelled,cancelTask,Задача отменена во время работы
+Completed,In Progress,reopenTask,Задача переоткрыта

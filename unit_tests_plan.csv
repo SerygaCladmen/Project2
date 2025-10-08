@@ -1,0 +1,6 @@
+Class,Test_Method,Description
+User,CreateTask_ValidData_ReturnsTask,Тестирует создание задачи с валидными данными
+User,AssignTask_ValidTask_TaskAssigned,Тестирует назначение задачи пользователю
+Task,UpdateStatus_ValidStatus_StatusUpdated,Тестирует изменение статуса задачи
+Task,AddComment_ValidComment_CommentAdded,Тестирует добавление комментария к задаче
+Task,SetDueDate_ValidDate_DueDateSet,Тестирует установку срока выполнения задачи

@@ -1,0 +1,9 @@
+Step,From,To,Action,Description
+1,User,UI,clickCreateTask(),Пользователь нажимает кнопку создания задачи
+2,UI,TaskController,createTaskRequest(),UI отправляет запрос на создание задачи
+3,TaskController,TaskService,validateTaskData(),Контроллер проверяет данные задачи
+4,TaskService,Database,insertTask(),Сервис сохраняет задачу в базу данных
+5,Database,TaskService,taskCreated,База данных подтверждает создание
+6,TaskService,TaskController,taskObject,Сервис возвращает объект задачи
+7,TaskController,UI,successResponse,Контроллер отправляет успешный ответ
+8,UI,User,showConfirmation,UI показывает подтверждение создания

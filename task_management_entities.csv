@@ -1,0 +1,65 @@
+Entity,Type,Details
+User,attribute,id
+User,attribute,name
+User,attribute,email
+User,attribute,role
+User,attribute,created_at
+User,method,createTask()
+User,method,assignTask()
+User,method,updateProfile()
+User,method,login()
+User,method,logout()
+User,relationship,creates Tasks
+User,relationship,assigned to Tasks
+User,relationship,belongs to Projects
+Task,attribute,id
+Task,attribute,title
+Task,attribute,description
+Task,attribute,status
+Task,attribute,priority
+Task,attribute,due_date
+Task,attribute,created_at
+Task,attribute,updated_at
+Task,method,updateStatus()
+Task,method,setDueDate()
+Task,method,addComment()
+Task,method,assignUser()
+Task,method,updatePriority()
+Task,relationship,belongs to Project
+Task,relationship,assigned to User
+Task,relationship,has Comments
+Task,relationship,has Status
+Project,attribute,id
+Project,attribute,name
+Project,attribute,description
+Project,attribute,start_date
+Project,attribute,end_date
+Project,attribute,status
+Project,attribute,created_at
+Project,method,createTask()
+Project,method,addMember()
+Project,method,updateStatus()
+Project,method,generateReport()
+Project,method,setDeadline()
+Project,relationship,contains Tasks
+Project,relationship,has Users
+Project,relationship,managed by User
+Status,attribute,id
+Status,attribute,name
+Status,attribute,description
+Status,attribute,color
+Status,attribute,order
+Status,method,updateName()
+Status,method,setColor()
+Status,method,changeOrder()
+Status,relationship,used by Tasks
+Comment,attribute,id
+Comment,attribute,text
+Comment,attribute,created_at
+Comment,attribute,author_id
+Comment,attribute,task_id
+Comment,method,editText()
+Comment,method,delete()
+Comment,method,getAuthor()
+Comment,relationship,belongs to Task
+Comment,relationship,created by User
